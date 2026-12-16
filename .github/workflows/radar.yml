@@ -1,0 +1,61 @@
+name: Radar de granizo
+
+on:
+  schedule:
+    - cron: "23 * * * *"        # toda hora, no minuto 23 (a hora cheia costuma atrasar no GitHub)
+  workflow_dispatch:            # botão "Run workflow"
+  push:
+    branches: [main]
+    paths: ["site/**", "coletor/**", "config/**", "testes/**", "dados/manual.csv", "dados/ignorar.txt", ".github/workflows/radar.yml"]
+
+permissions:
+  contents: write               # guardar os dados novos no repositório
+  pages: write
+  id-token: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  coletar-e-publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.publicar.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - name: Testar as regras
+        run: python3 -m unittest -q
+
+      - name: Coletar e montar o site
+        id: coleta
+        continue-on-error: true   # mesmo com falha, publica o que já estava guardado
+        run: python3 -m coletor.principal
+
+      - name: Guardar os dados novos
+        run: |
+          git config user.name "radar-granizo"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados
+          git diff --cached --quiet && echo "Nada novo para guardar" && exit 0
+          git commit -m "Coleta de $(TZ=America/Sao_Paulo date '+%d/%m/%Y %H:%M')"
+          git pull --rebase
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - id: publicar
+        uses: actions/deploy-pages@v4
+
+      - name: Avisar se a coleta falhou
+        if: steps.coleta.outcome == 'failure'
+        run: |
+          echo "Todas as fontes falharam nesta rodada. Veja o passo 'Coletar e montar o site'."
+          exit 1

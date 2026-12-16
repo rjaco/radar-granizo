@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Radar de granizo</title>
+<meta name="claude:search" content="Painel com mapa do Brasil que mostra onde há aviso de tempestade com granizo, onde o granizo já caiu e o histórico por mês, ano e cidade. A pessoa filtra por região, estado, cidade, dia e período. Faixa amarela de alerta no topo, mapa claro com áreas coloridas e pontos violeta. Também chamado de mapa de granizo ou monitor de tempestades.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffd21f'/%3E%3Ccircle cx='11' cy='11' r='4' fill='%2315131c'/%3E%3Ccircle cx='21' cy='15' r='5' fill='%2315131c'/%3E%3Ccircle cx='12' cy='22' r='4.5' fill='%2315131c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>Radar de granizo</h1>
+    <p id="manchete">Carregando os avisos e os registros de granizo…</p>
+  </div>
+  <p id="atualizado"></p>
+</header>
+<p id="alerta" role="status" hidden></p>
+
+<nav role="tablist" aria-label="O que mostrar no mapa">
+  <button role="tab" id="aba-vai-cair" aria-controls="painel" aria-selected="true">Vai cair</button>
+  <button role="tab" id="aba-caiu" aria-controls="painel" aria-selected="false">Caiu</button>
+  <button role="tab" id="aba-historico" aria-controls="painel" aria-selected="false">Histórico</button>
+</nav>
+
+<form id="filtros">
+  <label>Região
+    <select id="regiao">
+      <option value="">Brasil todo</option>
+      <option value="entorno">Brasília e entorno, 200 km</option>
+      <option>Centro-Oeste</option><option>Sudeste</option><option>Sul</option><option>Nordeste</option><option>Norte</option>
+    </select></label>
+  <label>Estado <select id="uf"><option value="">Todos</option></select></label>
+  <label class="cidade">Cidade <input id="cidade" type="search" list="cidades" placeholder="Ex.: Anápolis, GO" autocomplete="off"></label>
+  <datalist id="cidades"></datalist>
+  <label data-aba="caiu">Período
+    <select id="periodo"><option value="7">7 dias</option><option value="30">30 dias</option><option value="90" selected>90 dias</option><option value="365">12 meses</option></select></label>
+  <label data-aba="caiu historico">Fonte
+    <select id="fonte"><option value="">Todas</option><option value="noticia">Notícias</option><option value="aeroporto">Aeroportos</option><option value="manual">Anotados por nós</option></select></label>
+  <label data-aba="historico">Ano <select id="ano"><option value="">Todos</option></select></label>
+  <label data-aba="caiu" class="marcar"><input id="tempestades" type="checkbox"> Tempestades fortes</label>
+  <button type="reset" id="limpar">Limpar</button>
+</form>
+
+<main>
+  <section id="area-mapa" aria-label="Mapa">
+    <div id="dias" role="group" aria-label="Dia do aviso"></div>
+    <div id="mapa"></div>
+    <ul id="legenda"></ul>
+  </section>
+  <section id="painel" role="tabpanel" aria-live="polite"></section>
+</main>
+
+<footer>
+  <div>
+    <h2>Fontes e última leitura</h2>
+    <ul id="fontes"></ul>
+    <p><a href="dados/granizo.csv" download>Baixar todos os casos em planilha</a></p>
+  </div>
+  <div>
+    <h2>Como ler</h2>
+    <p><b>Vai cair</b> são avisos do INMET. Eles cobrem áreas grandes e indicam risco, não certeza.</p>
+    <p><b>Caiu</b> junta granizo observado em 112 aeroportos e casos achados em jornais por regras automáticas. Abra a notícia antes de decidir uma viagem.</p>
+    <p>Cidade sem caso aqui não significa que não caiu granizo. Pode ser que ninguém tenha registrado.</p>
+    <p>Distâncias em linha reta a partir do Plano Piloto. Frota de carros, caminhonetes e utilitários: IBGE e Senatran, 2025.</p>
+  </div>
+</footer>
+<script src="vendor/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

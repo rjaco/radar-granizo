@@ -1,0 +1,1 @@
+# Um id por linha para esconder do painel um caso errado. O id aparece no detalhe de cada caso.
