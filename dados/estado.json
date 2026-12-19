@@ -1,29 +1,30 @@
 {
  "fontes": {
   "INMET": {
-   "ultimo_ok": "2026-12-19T03:32-03:00",
-   "ok": false,
-   "detalhe": "",
-   "erro": "https://apiprevmet3.inmet.gov.br/avisos/ativos: <urlopen error timed out>"
+   "ultimo_ok": "2026-12-19T15:37-03:00",
+   "ok": true,
+   "detalhe": "4 avisos de tempestade",
+   "erro": null
   },
   "Aeroportos": {
-   "ultimo_ok": "2026-12-19T10:25-03:00",
+   "ultimo_ok": "2026-12-19T15:37-03:00",
    "ok": true,
    "detalhe": "0 com granizo nos últimos 3 dias",
    "erro": null
   },
   "Notícias": {
-   "ultimo_ok": "2026-12-19T10:25-03:00",
+   "ultimo_ok": "2026-12-19T15:37-03:00",
    "ok": true,
    "detalhe": "38 de 39 jornais lidos",
    "erro": null
   }
  },
  "inmet_ativos": [
-  "56762",
-  "56764",
-  "56765"
+  "56771",
+  "56772",
+  "56773",
+  "56774"
  ],
  "inicio_arquivo_avisos": "2026-12-16",
- "salvo_em": "2026-12-19T10:25-03:00"
+ "salvo_em": "2026-12-19T15:37-03:00"
 }
