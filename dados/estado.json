@@ -1,19 +1,19 @@
 {
  "fontes": {
   "INMET": {
-   "ultimo_ok": "2026-12-19T19:21-03:00",
+   "ultimo_ok": "2026-12-19T22:16-03:00",
    "ok": true,
    "detalhe": "4 avisos de tempestade",
    "erro": null
   },
   "Aeroportos": {
-   "ultimo_ok": "2026-12-19T19:21-03:00",
+   "ultimo_ok": "2026-12-19T22:16-03:00",
    "ok": true,
    "detalhe": "0 com granizo nos últimos 3 dias",
    "erro": null
   },
   "Notícias": {
-   "ultimo_ok": "2026-12-19T19:21-03:00",
+   "ultimo_ok": "2026-12-19T22:16-03:00",
    "ok": true,
    "detalhe": "38 de 39 jornais lidos",
    "erro": null
@@ -26,5 +26,5 @@
   "56774"
  ],
  "inicio_arquivo_avisos": "2026-12-16",
- "salvo_em": "2026-12-19T19:21-03:00"
+ "salvo_em": "2026-12-19T22:16-03:00"
 }
