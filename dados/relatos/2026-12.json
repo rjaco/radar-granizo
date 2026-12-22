@@ -250,5 +250,6 @@
 {"id":"aeroporto-DAOV-2026-12-22","data":"2026-12-22","hora":"18:00","pais":"DZ","lugar":"Ghriss","lat":35.208,"lon":0.147,"fonte":"aeroporto","rajada":56,"boletim":"DAOV 221700Z 01017G30KT 5000 TSGRRA FEW026CB BKN026 08/07 Q1016"},
 {"id":"noticia-3300456-2026-12-22","data":"2026-12-22","pais":"BR","uf":"RJ","lugar":"Belford Roxo","lat":-22.764,"lon":-43.399,"fonte":"noticia","ibge":3300456,"links":[{"t":"Região metropolitana do RJ registra chuva forte e granizo","u":"https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/22/regiao-metropolitana-do-rj-registra-chuva-forte.ghtml","v":"g1.globo.com"}]},
 {"id":"noticia-NZ-christchurch-2026-12-22","data":"2026-12-22","pais":"NZ","uf":"Canterbury","lugar":"Christchurch","lat":-43.533,"lon":172.633,"fonte":"noticia","links":[{"t":"Sudden storm brings hail, lightning, thunder to parts of Christchurch","u":"https://www.odt.co.nz/canterbury/christchurch/sudden-storm-brings-hail-lightning-thunder-to-parts-of-christchurch-xj2iozqm","v":"odt.co.nz"}]},
-{"id":"nws-202612222029-35.23--100.61","data":"2026-12-22","hora":"14:29","pais":"US","uf":"TX","lugar":"Mclean","lat":35.23,"lon":-100.61,"mm":25,"fonte":"nws","condado":"Gray"}
+{"id":"nws-202612222029-35.23--100.61","data":"2026-12-22","hora":"14:29","pais":"US","uf":"TX","lugar":"Mclean","lat":35.23,"lon":-100.61,"mm":25,"fonte":"nws","condado":"Gray"},
+{"id":"nws-202612222202-34.87--99.51","data":"2026-12-22","hora":"16:02","pais":"US","uf":"OK","lugar":"Mangum","lat":34.87,"lon":-99.51,"mm":25,"fonte":"nws","condado":"Greer"}
 ]
