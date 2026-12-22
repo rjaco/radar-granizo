@@ -28,8 +28,12 @@ REGIOES_DF = {
 }
 
 
+# letras que não são "letra + acento" e por isso sobrevivem à limpeza
+TROCA = str.maketrans({"ı": "i", "ł": "l", "Ł": "L", "đ": "d", "Đ": "D", "ø": "o", "Ø": "O", "æ": "ae", "Æ": "AE", "œ": "oe", "Œ": "OE"})
+
+
 def simples(t):
-    return "".join(c for c in unicodedata.normalize("NFD", t) if unicodedata.category(c) != "Mn").lower()
+    return "".join(c for c in unicodedata.normalize("NFD", t.translate(TROCA)) if unicodedata.category(c) != "Mn").lower()
 
 
 @lru_cache(1)

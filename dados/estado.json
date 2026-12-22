@@ -1,21 +1,75 @@
 {
  "fontes": {
-  "INMET": {
-   "ultimo_ok": "2026-12-22T13:59-03:00",
+  "inmet": {
+   "ultimo_ok": "2026-12-22T19:00-03:00",
    "ok": true,
-   "detalhe": "6 avisos de tempestade",
+   "detalhe": 6,
    "erro": null
   },
-  "Aeroportos": {
-   "ultimo_ok": "2026-12-22T13:59-03:00",
+  "aeroportos": {
+   "ultimo_ok": "2026-12-22T19:00-03:00",
    "ok": true,
-   "detalhe": "0 com granizo nos últimos 3 dias",
+   "detalhe": 0,
    "erro": null
   },
-  "Notícias": {
-   "ultimo_ok": "2026-12-22T13:59-03:00",
+  "nws": {
+   "ultimo_ok": "2026-12-22T19:00-03:00",
    "ok": true,
-   "detalhe": "38 de 39 jornais lidos",
+   "detalhe": 6,
+   "erro": null
+  },
+  "cocorahs": {
+   "ultimo_ok": "2026-12-22T19:00-03:00",
+   "ok": true,
+   "detalhe": 2,
+   "erro": null
+  },
+  "dwd": {
+   "ultimo_ok": "2026-12-22T19:00-03:00",
+   "ok": true,
+   "detalhe": 0,
+   "erro": null
+  },
+  "avisos_eua": {
+   "ultimo_ok": "2026-12-22T19:00-03:00",
+   "ok": true,
+   "detalhe": 9,
+   "erro": null
+  },
+  "meteoalarm": {
+   "ultimo_ok": "2026-12-22T19:00-03:00",
+   "ok": true,
+   "detalhe": 4,
+   "erro": null
+  },
+  "smn_ar": {
+   "ultimo_ok": "2026-12-22T19:00-03:00",
+   "ok": true,
+   "detalhe": 115,
+   "erro": null
+  },
+  "dmh_py": {
+   "ultimo_ok": "2026-12-22T19:00-03:00",
+   "ok": true,
+   "detalhe": 0,
+   "erro": null
+  },
+  "omm": {
+   "ultimo_ok": "2026-12-22T19:00-03:00",
+   "ok": true,
+   "detalhe": 15,
+   "erro": null
+  },
+  "jornais_br": {
+   "ultimo_ok": "2026-12-22T19:00-03:00",
+   "ok": true,
+   "detalhe": 27,
+   "erro": null
+  },
+  "gdelt": {
+   "ultimo_ok": "2026-12-22T19:00-03:00",
+   "ok": true,
+   "detalhe": 1,
    "erro": null
   }
  },
@@ -28,5 +82,10 @@
   "56810"
  ],
  "inicio_arquivo_avisos": "2026-12-16",
- "salvo_em": "2026-12-22T13:59-03:00"
+ "salvo_em": "2026-12-22T19:00-03:00",
+ "ate": {
+  "aeroportos": "2026-12-22T22:00+00:00",
+  "gdelt": "2026-12-22T21:30+00:00"
+ },
+ "coletado_em": "2026-12-22T19:00-03:00"
 }

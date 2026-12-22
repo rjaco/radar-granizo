@@ -54,23 +54,6 @@ def main():
         ensure_ascii=False, separators=(",", ":")), "utf-8")
     print(len(linhas), "municípios, sem frota:", sum(not l[5] for l in linhas), "ano", ano)
 
-    malha = json.loads(baixar(IBGE + "v3/malhas/paises/BR?formato=application/vnd.geo%2Bjson&intrarregiao=UF&qualidade=minima"))
-    def arred(c):
-        return [round(c[0], 2), round(c[1], 2)] if isinstance(c[0], (int, float)) else [arred(x) for x in c]
-    feicoes = [{"type": "Feature", "properties": {"uf": ufs[f["properties"]["codarea"]]["uf"], "nome": ufs[f["properties"]["codarea"]]["nome"]},
-                "geometry": {"type": f["geometry"]["type"], "coordinates": arred(f["geometry"]["coordinates"])}} for f in malha["features"]]
-    (CONFIG / "estados.json").write_text(json.dumps({"type": "FeatureCollection", "features": feicoes}, ensure_ascii=False, separators=(",", ":")), "utf-8")
-
-    iem = json.loads(baixar("https://mesonet.agron.iastate.edu/geojson/network/BR__ASOS.geojson"))
-    nomes = {}
-    for s in json.loads(baixar("https://aviationweather.gov/api/data/stationinfo?bbox=-34,-74,6,-34&format=json")):
-        if s["country"] == "BR":
-            nomes[s["icaoId"]] = s["site"]
-    aero = [[f["id"], nomes.get(f["id"]) or f["properties"]["sname"], round(f["geometry"]["coordinates"][1], 4), round(f["geometry"]["coordinates"][0], 4)]
-            for f in iem["features"] if f["properties"]["online"]]
-    (CONFIG / "aeroportos.json").write_text(json.dumps(sorted(aero), ensure_ascii=False, separators=(",", ":")).replace("],[", "],\n["), "utf-8")
-    print(len(aero), "aeroportos")
-
 
 if __name__ == "__main__":
     main()

@@ -1,75 +1,68 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
+<!doctype html>
+<html lang="pt">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Radar de granizo</title>
-<meta name="claude:search" content="Painel com mapa do Brasil que mostra onde há aviso de tempestade com granizo, onde o granizo já caiu e o histórico por mês, ano e cidade. A pessoa filtra por região, estado, cidade, dia e período. Faixa amarela de alerta no topo, mapa claro com áreas coloridas e pontos violeta. Também chamado de mapa de granizo ou monitor de tempestades.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffd21f'/%3E%3Ccircle cx='11' cy='11' r='4' fill='%2315131c'/%3E%3Ccircle cx='21' cy='15' r='5' fill='%2315131c'/%3E%3Ccircle cx='12' cy='22' r='4.5' fill='%2315131c'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
-<link rel="stylesheet" href="vendor/leaflet.css">
+<meta name="description" content="Onde caiu granizo, de que tamanho e se está confirmado: Brasil, Estados Unidos, México, Europa e América do Sul.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://tiles.openfreemap.org; img-src 'self' data: blob: https://tiles.openfreemap.org; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#0e3f3f">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fontes/barlow-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
 <link rel="stylesheet" href="estilo.css">
+<script src="tema.js"></script>
 </head>
 <body>
-<header>
-  <div>
-    <h1>Radar de granizo</h1>
-    <p id="manchete">Carregando os avisos e os registros de granizo…</p>
+<header class="topo">
+  <a class="marca" href="./" data-t-aria="inicio">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5"/><circle cx="16.6" cy="15.4" r="9.6"/><circle cx="17.2" cy="14.8" r="5"/><circle class="nucleo" cx="17.6" cy="14.4" r="1.9"/></svg>
+    <span data-t="nome"></span>
+  </a>
+  <p class="atualizado" id="atualizado" aria-live="polite"></p>
+  <div class="ajustes">
+    <select id="idioma" data-t-aria="idioma"></select>
+    <select id="unidade" data-t-aria="unidade"><option value="cm">cm</option><option value="pol">in</option></select>
+    <button type="button" id="tema" data-t-aria="tema"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.2"/><path d="M10 2.8a7.2 7.2 0 0 1 0 14.4z"/></svg></button>
   </div>
-  <p id="atualizado"></p>
 </header>
-<p id="alerta" role="status" hidden></p>
 
-<nav role="tablist" aria-label="O que mostrar no mapa">
-  <button role="tab" id="aba-vai-cair" aria-controls="painel" aria-selected="true">Vai cair</button>
-  <button role="tab" id="aba-caiu" aria-controls="painel" aria-selected="false">Caiu</button>
-  <button role="tab" id="aba-historico" aria-controls="painel" aria-selected="false">Histórico</button>
-</nav>
-
-<form id="filtros">
-  <label>Região
-    <select id="regiao">
-      <option value="">Brasil todo</option>
-      <option value="entorno">Brasília e entorno, 200 km</option>
-      <option>Centro-Oeste</option><option>Sudeste</option><option>Sul</option><option>Nordeste</option><option>Norte</option>
-    </select></label>
-  <label>Estado <select id="uf"><option value="">Todos</option></select></label>
-  <label class="cidade">Cidade <input id="cidade" type="search" list="cidades" placeholder="Ex.: Anápolis, GO" autocomplete="off"></label>
-  <datalist id="cidades"></datalist>
-  <label data-aba="caiu">Período
-    <select id="periodo"><option value="7">7 dias</option><option value="30">30 dias</option><option value="90" selected>90 dias</option><option value="365">12 meses</option></select></label>
-  <label data-aba="caiu historico">Fonte
-    <select id="fonte"><option value="">Todas</option><option value="noticia">Notícias</option><option value="aeroporto">Aeroportos</option><option value="manual">Anotados por nós</option></select></label>
-  <label data-aba="historico">Ano <select id="ano"><option value="">Todos</option></select></label>
-  <label data-aba="caiu" class="marcar"><input id="tempestades" type="checkbox"> Tempestades fortes</label>
-  <button type="reset" id="limpar">Limpar</button>
-</form>
-
-<main>
-  <section id="area-mapa" aria-label="Mapa">
-    <div id="dias" role="group" aria-label="Dia do aviso"></div>
+<main class="palco">
+  <section class="mapa-area" data-t-aria="mapa">
     <div id="mapa"></div>
-    <ul id="legenda"></ul>
+    <p id="sem-mapa" hidden></p>
+    <details class="legenda" id="legenda"><summary data-t="legenda"></summary><div id="legenda-corpo"></div></details>
   </section>
-  <section id="painel" role="tabpanel" aria-live="polite"></section>
-</main>
 
-<footer>
-  <div>
-    <h2>Fontes e última leitura</h2>
-    <ul id="fontes"></ul>
-    <p><a href="dados/granizo.csv" download>Baixar todos os casos em planilha</a></p>
-  </div>
-  <div>
-    <h2>Como ler</h2>
-    <p><b>Vai cair</b> são avisos do INMET. Eles cobrem áreas grandes e indicam risco, não certeza.</p>
-    <p><b>Caiu</b> junta granizo observado em 112 aeroportos e casos achados em jornais por regras automáticas. Abra a notícia antes de decidir uma viagem.</p>
-    <p>Cidade sem caso aqui não significa que não caiu granizo. Pode ser que ninguém tenha registrado.</p>
-    <p>Distâncias em linha reta a partir do Plano Piloto. Frota de carros, caminhonetes e utilitários: IBGE e Senatran, 2025.</p>
-  </div>
-</footer>
-<script src="vendor/leaflet.js"></script>
-<script src="app.js"></script>
+  <section class="painel" id="painel">
+    <button type="button" class="alca" id="alca" data-t-aria="alca"><span></span></button>
+    <div class="rolagem" id="rolagem">
+    <div id="faixas"></div>
+    <div class="cabeca">
+      <h1 id="resumo" aria-live="polite"></h1>
+      <form class="filtros" id="filtros">
+        <div class="linha">
+          <label><span data-t="onde"></span><select id="onde"></select></label>
+          <label id="rotulo-estado" hidden><span data-t="estado"></span><select id="estado"></select></label>
+          <label><span data-t="quando"></span><select id="quando"></select></label>
+        </div>
+        <fieldset class="gabarito">
+          <legend data-t="tamanho_minimo"></legend>
+          <div class="placa" id="placa"></div>
+        </fieldset>
+        <div class="linha chaves">
+          <label class="chave"><input type="checkbox" id="so-granizo" checked><span class="trilho"></span><span data-t="so_granizo"></span></label>
+          <label class="chave"><input type="checkbox" id="so-confirmados"><span class="trilho"></span><span data-t="so_confirmados"></span></label>
+        </div>
+      </form>
+    </div>
+    <div class="abas" role="tablist" id="abas"></div>
+    <div class="conteudo" id="conteudo" role="tabpanel" tabindex="-1"></div>
+    </div>
+  </section>
+</main>
+<noscript><p style="padding:2rem">Este painel precisa de JavaScript. This page needs JavaScript.</p></noscript>
+<script type="module" src="js/app.js"></script>
 </body>
 </html>

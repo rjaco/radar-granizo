@@ -2,7 +2,9 @@ name: Radar de granizo
 
 on:
   schedule:
-    - cron: "23 * * * *"        # toda hora, no minuto 23 (a hora cheia costuma atrasar no GitHub)
+    # O GitHub não garante a hora e pula várias execuções. Pedir quatro por hora aumenta a chance de rodar;
+    # se uma ainda estiver em andamento, a seguinte espera na fila e as demais são descartadas.
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:            # botão "Run workflow"
   push:
     branches: [main]
@@ -20,7 +22,7 @@ concurrency:
 jobs:
   coletar-e-publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     environment:
       name: github-pages
       url: ${{ steps.publicar.outputs.page_url }}
@@ -43,9 +45,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add dados
           git diff --cached --quiet && echo "Nada novo para guardar" && exit 0
-          git commit -m "Coleta de $(TZ=America/Sao_Paulo date '+%d/%m/%Y %H:%M')"
-          git pull --rebase
-          git push
+          git commit -q -m "Coleta de $(TZ=America/Sao_Paulo date '+%d/%m/%Y %H:%M')"
+          git pull -q --rebase
+          git push -q
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4

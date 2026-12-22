@@ -1,0 +1,22 @@
+[
+{"id":"cocorahs-202012011400-42.46--73.67","data":"2020-12-01","hora":"09:00","pais":"US","uf":"NY","lugar":"Valatie","lat":42.46,"lon":-73.67,"fonte":"cocorahs"},
+{"id":"nws-202012072000-34.69--80.70","data":"2020-12-07","hora":"15:00","pais":"US","uf":"SC","lugar":"Elgin","lat":34.69,"lon":-80.7,"mm":18,"fonte":"nws","condado":"Lancaster"},
+{"id":"nws-202012072038-33.52--81.96","data":"2020-12-07","hora":"15:38","pais":"US","uf":"SC","lugar":"North Augusta","lat":33.52,"lon":-81.96,"mm":6,"fonte":"nws","condado":"Aiken"},
+{"id":"nws-202012072040-33.54--81.97","data":"2020-12-07","hora":"15:40","pais":"US","uf":"SC","lugar":"Belvedere","lat":33.54,"lon":-81.97,"mm":6,"fonte":"nws","condado":"Aiken"},
+{"id":"nws-202012072045-33.78--81.85","data":"2020-12-07","hora":"15:45","pais":"US","uf":"SC","lugar":"Trenton","lat":33.78,"lon":-81.85,"mm":6,"fonte":"nws","condado":"Edgefield"},
+{"id":"nws-202012072051-34.11--80.71","data":"2020-12-07","hora":"15:51","pais":"US","uf":"SC","lugar":"Elgin","lat":34.11,"lon":-80.71,"mm":6,"fonte":"nws","condado":"Kershaw"},
+{"id":"nws-202012072230-33.03--80.87","data":"2020-12-07","hora":"17:30","pais":"US","uf":"SC","lugar":"Colleton","lat":33.03,"lon":-80.87,"fonte":"nws","condado":"Colleton"},
+{"id":"nws-202012072318-32.91--80.67","data":"2020-12-07","hora":"18:18","pais":"US","uf":"SC","lugar":"Walterboro","lat":32.91,"lon":-80.67,"fonte":"nws","condado":"Colleton"},
+{"id":"nws-202012080000-32.73--80.08","data":"2020-12-07","hora":"19:00","pais":"US","uf":"SC","lugar":"Johns Island","lat":32.73,"lon":-80.08,"fonte":"nws","condado":"Charleston"},
+{"id":"nws-202012080037-32.83--80.09","data":"2020-12-07","hora":"19:37","pais":"US","uf":"SC","lugar":"Shadowmoss","lat":32.83,"lon":-80.09,"fonte":"nws","condado":"Charleston"},
+{"id":"nws-202012080042-32.81--80.07","data":"2020-12-07","hora":"19:42","pais":"US","uf":"SC","lugar":"Shadowmoss","lat":32.81,"lon":-80.07,"fonte":"nws","condado":"Charleston"},
+{"id":"nws-202012080044-32.75--79.94","data":"2020-12-07","hora":"19:44","pais":"US","uf":"SC","lugar":"Charleston","lat":32.75,"lon":-79.94,"mm":6,"fonte":"nws","condado":"Charleston"},
+{"id":"nws-202012152235-34.29--91.34","data":"2020-12-15","hora":"16:35","pais":"US","uf":"AR","lugar":"De Witt","lat":34.29,"lon":-91.34,"mm":6,"fonte":"nws","condado":"Arkansas"},
+{"id":"nws-202012172358-45.40--122.50","data":"2020-12-17","hora":"15:58","pais":"US","uf":"OR","lugar":"Damascus","lat":45.4,"lon":-122.5,"mm":6,"fonte":"nws","condado":"Clackamas"},
+{"id":"cocorahs-202012240700-40.5--105.08","data":"2020-12-24","hora":"00:00","pais":"US","uf":"CO","lugar":"Fort Collins","lat":40.5,"lon":-105.08,"fonte":"cocorahs"},
+{"id":"cocorahs-202012270700-40.5--105.08","data":"2020-12-27","hora":"00:00","pais":"US","uf":"CO","lugar":"Fort Collins","lat":40.5,"lon":-105.08,"fonte":"cocorahs"},
+{"id":"cocorahs-202012280800-33.83--118.39","data":"2020-12-28","hora":"00:00","pais":"US","uf":"CA","lugar":"Redondo Beach","lat":33.83,"lon":-118.39,"fonte":"cocorahs"},
+{"id":"cocorahs-202012282352-33.83--117.78","data":"2020-12-28","hora":"15:52","pais":"US","uf":"CA","lugar":"Orange","lat":33.83,"lon":-117.78,"mm":10,"fonte":"cocorahs"},
+{"id":"nws-202012300145-33.68--101.38","data":"2020-12-29","hora":"19:45","pais":"US","uf":"TX","lugar":"Ralls","lat":33.68,"lon":-101.38,"mm":22,"fonte":"nws","condado":"Crosby"},
+{"id":"nws-202012300256-33.68--101.38","data":"2020-12-29","hora":"20:56","pais":"US","uf":"TX","lugar":"Ralls","lat":33.68,"lon":-101.38,"mm":22,"fonte":"nws","condado":"Crosby"}
+]
