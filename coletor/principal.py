@@ -284,7 +284,7 @@ def montar_site(estado, agora, avisos_mundo=()):
     limite = agora.strftime("%Y-%m-%d %H:%M")
     nivel = {"Perigo Potencial": 2, "Perigo": 3, "Grande Perigo": 4}
     brasil = [{"id": f"inmet-{i}", "fonte": "inmet", "pais": "BR", "granizo": a["granizo"], "nivel": nivel.get(a["nivel"], 2), "evento": a["evento"], "inicio": a["inicio"].replace(" ", "T") + ":00-03:00",
-               "fim": a["fim"].replace(" ", "T") + ":00-03:00", "area": a["areas"] or a["estados"], "texto": a["riscos"][:400], "url": f"https://avisos.inmet.gov.br/{i}", "geo": a["geo"]}
+               "fim": a["fim"].replace(" ", "T") + ":00-03:00", "area": re.sub(r"\s*,\s*", ", ", a["areas"] or a["estados"]), "texto": a["riscos"][:400], "url": f"https://avisos.inmet.gov.br/{i}", "geo": a["geo"]}
               for i, a in arquivo.items() if i in set(estado.get("inmet_ativos", [])) and a["fim"] >= limite]
     todos_avisos = juntar_avisos(brasil + list(avisos_mundo))
 

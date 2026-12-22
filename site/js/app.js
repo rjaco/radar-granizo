@@ -67,7 +67,8 @@ const elo = (url, ...f) => (/^https?:\/\//.test(url || "") ? el("a", { href: url
 const classe = (mm) => (!mm ? 0 : mm < 20 ? 1 : mm < 40 ? 2 : mm < 70 ? 3 : 4);
 const DIAMETRO = [11, 10, 17, 26, 36];
 const corPedra = (mm) => `var(--p${classe(mm)})`;
-const medida = (mm) => (unidade === "pol" ? num(mm / 25.4, mm < 25 ? 2 : 1) + " in" : num(mm / 10, mm % 10 ? 1 : 0) + " cm");
+// aeroporto que anota "granizo miúdo" quer dizer menos de 5 mm, não uma medida
+const medida = (mm) => mm < 5 ? (unidade === "pol" ? "<0.2 in" : `<${num(0.5, 1)} cm`) : (unidade === "pol" ? num(mm / 25.4, mm < 25 ? 2 : 1) + " in" : num(mm / 10, mm % 10 ? 1 : 0) + " cm");
 const marcaTamanho = (mm) => (unidade === "pol" ? num(mm / 25.4, 1) + " in" : medida(mm));
 const vento = (v) => (unidade === "pol" ? num(Math.round(v / 1.609)) + " mph" : num(v) + " km/h");
 const distancia = (k) => (unidade === "pol" ? num(Math.round(k / 1.609)) + " mi" : num(k) + " km");
@@ -175,7 +176,7 @@ function desenharResumo(lista) {
   const provados = lista.filter((c) => c.c && c.mm), maior = (provados.length ? provados : lista).reduce((a, b) => ((b.mm || 0) > (a?.mm || 0) ? b : a), null);
   const certos = lista.filter((c) => c.c).length;
   let s = `${t("r_casos", { n: lista.length, quando })}, ${!certos ? t("r_conf0") : certos === lista.length && certos > 1 ? t("r_todos") : t("r_conf", { n: certos })}.`;
-  if (maior?.mm) s += " " + t("r_maior", { mm: medida(maior.mm), lugar: lugar(maior) + (["BR", "US"].includes(e.onde) && maior.u ? ` (${maior.u})` : e.onde.length > 2 ? ` (${nomePais(maior.p)})` : "") });
+  if (maior?.mm >= 5) s += " " + t("r_maior", { mm: medida(maior.mm), lugar: lugar(maior) + (["BR", "US"].includes(e.onde) && maior.u ? ` (${maior.u})` : e.onde.length > 2 ? ` (${nomePais(maior.p)})` : "") });
   $("resumo").textContent = s;
 }
 
