@@ -10,8 +10,8 @@ Roda sozinho no GitHub Actions. Não usa IA, não gasta tokens, não tem chave d
 
 - Filtrar por região, país, estado, **perto de mim**, período e ano (desde 2016).
 - **Só granizo:** esconde tempestades e avisos que não citam granizo.
-- **Só confirmados:** esconde o que só um jornal ou morador contou.
-- Escolher o tamanho mínimo da pedra no gabarito: 1, 2, 4 ou 7 cm.
+- **Mostrar:** todos, só confirmados (mesmo sem tamanho), só confirmados com medida ou ativos agora (aviso valendo ou caso nas últimas 24 horas).
+- **Mais filtros:** país, estado, tamanho mínimo da pedra, só com carros atingidos.
 - Ver avisos em vigor, notícias, época do granizo, maiores pedras e baixar tudo em CSV.
 - Mandar um link: o endereço guarda os filtros e o caso aberto.
 
@@ -43,7 +43,7 @@ O resto aparece como círculo vazado, "ainda não confirmado". Relatos do mesmo 
 | SMN e DMH | Alertas | Argentina e Paraguai | CC BY 4.0 (SMN) |
 | [Índice da OMM](https://severeweather.wmo.int/) | Avisos | México e demais países | Com citação |
 
-Mapa: [OpenFreeMap](https://openfreemap.org), [OpenStreetMap](https://www.openstreetmap.org/copyright), [MapLibre](https://maplibre.org/). Cadastros: [GeoNames](https://www.geonames.org/) (CC BY 4.0), [Natural Earth](https://www.naturalearthdata.com/), IBGE e Senatran (frota de 2025), [municipios-brasileiros](https://github.com/kelvins/municipios-brasileiros) (MIT). Letra: Barlow (OFL).
+Mapa: [OpenFreeMap](https://openfreemap.org), [OpenStreetMap](https://www.openstreetmap.org/copyright), [MapLibre](https://maplibre.org/). Cadastros: [GeoNames](https://www.geonames.org/) (CC BY 4.0), [Natural Earth](https://www.naturalearthdata.com/), IBGE e Senatran (frota de 2025), [municipios-brasileiros](https://github.com/kelvins/municipios-brasileiros) (MIT). Letra: Geist (OFL).
 
 ### O que ficou de fora, e por quê
 

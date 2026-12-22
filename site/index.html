@@ -6,10 +6,9 @@
 <title>Radar de granizo</title>
 <meta name="description" content="Onde caiu granizo, de que tamanho e se está confirmado: Brasil, Estados Unidos, México, Europa e América do Sul.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://tiles.openfreemap.org; img-src 'self' data: blob: https://tiles.openfreemap.org; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<meta name="theme-color" content="#0e3f3f">
+<meta name="theme-color" content="#10161d">
 <link rel="icon" href="icone.svg" type="image/svg+xml">
-<link rel="preload" href="fontes/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fontes/barlow-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fontes/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
 <link rel="stylesheet" href="estilo.css">
 <script src="tema.js"></script>
@@ -17,7 +16,7 @@
 <body>
 <header class="topo">
   <a class="marca" href="./" data-t-aria="inicio">
-    <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5"/><circle cx="16.6" cy="15.4" r="9.6"/><circle cx="17.2" cy="14.8" r="5"/><circle class="nucleo" cx="17.6" cy="14.4" r="1.9"/></svg>
+    <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14"/><circle cx="16" cy="16" r="8.6"/><path d="M16 16 26 6.2"/><circle class="nucleo" cx="16" cy="16" r="2.6"/></svg>
     <span data-t="nome"></span>
   </a>
   <p class="atualizado" id="atualizado" aria-live="polite"></p>
@@ -40,21 +39,29 @@
     <div class="rolagem" id="rolagem">
     <div id="faixas"></div>
     <div class="cabeca">
-      <h1 id="resumo" aria-live="polite"></h1>
+      <h1 id="resumo" class="so-leitor" aria-live="polite"></h1>
+      <div class="numeros" id="numeros"></div>
       <form class="filtros" id="filtros">
-        <div class="linha">
-          <label><span data-t="onde"></span><select id="onde"></select></label>
-          <label id="rotulo-estado" hidden><span data-t="estado"></span><select id="estado"></select></label>
-          <label><span data-t="quando"></span><select id="quando"></select></label>
+        <div class="regioes" id="regioes" role="group" data-t-aria="onde"></div>
+        <div class="periodo">
+          <div class="segmento" id="periodo" role="group" data-t-aria="quando"></div>
+          <select id="ano" data-t-aria="ano"></select>
         </div>
-        <fieldset class="gabarito">
-          <legend data-t="tamanho_minimo"></legend>
-          <div class="placa" id="placa"></div>
-        </fieldset>
-        <div class="linha chaves">
-          <label class="chave"><input type="checkbox" id="so-granizo" checked><span class="trilho"></span><span data-t="so_granizo"></span></label>
-          <label class="chave"><input type="checkbox" id="so-confirmados"><span class="trilho"></span><span data-t="so_confirmados"></span></label>
-        </div>
+        <div class="segmento" id="situacao" role="group" data-t-aria="mostrar"></div>
+        <p class="explica" id="explica"></p>
+        <details class="mais-filtros" id="mais-filtros">
+          <summary><span data-t="mais_filtros"></span><b id="quantos-filtros" hidden></b></summary>
+          <div class="grade">
+            <label><span data-t="pais"></span><select id="onde"></select></label>
+            <label id="rotulo-estado"><span data-t="estado"></span><select id="estado"></select></label>
+            <label><span data-t="tamanho_minimo"></span><select id="pedra"></select></label>
+            <div class="chaves">
+              <label class="chave"><input type="checkbox" id="so-carros"><span class="trilho"></span><span data-t="so_carros"></span></label>
+              <label class="chave"><input type="checkbox" id="so-granizo" checked><span class="trilho"></span><span data-t="so_granizo"></span></label>
+            </div>
+            <button type="button" class="botao" id="limpar" data-t="limpar"></button>
+          </div>
+        </details>
       </form>
     </div>
     <div class="abas" role="tablist" id="abas"></div>

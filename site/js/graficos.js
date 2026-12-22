@@ -22,7 +22,7 @@ export function barras(itens, { cores, nomes, altura = 150, cada = 1, formato = 
       svg.append(s("path", { fill: cores[p], d: `M${x} ${y + alto}V${y + r}Q${x} ${y} ${x + r} ${y}H${x + larg - r}Q${x + larg} ${y} ${x + larg} ${y + r}V${y + alto}Z` }));
     });
     if (k === pico && soma(it)) svg.append(s("text", { class: "forte", x: Math.min(L - 14, Math.max(14, x + larg / 2)), y: y - 5, "text-anchor": "middle" }, formato(soma(it))));
-    if (it.curto && k % cada === 0) svg.append(s("text", { class: it.forte ? "forte" : "", x: x + larg / 2, y: altura - 6, "text-anchor": k === 0 && cada > 1 ? "start" : "middle" }, it.curto));
+    if (it.curto && k % cada === 0) svg.append(s("text", { class: it.forte ? "forte" : "", x: cada > 1 && k === 0 ? 0 : cada > 1 && k + cada / 2 > itens.length ? L : x + larg / 2, y: altura - 6, "text-anchor": cada === 1 ? "middle" : k === 0 ? "start" : k + cada / 2 > itens.length ? "end" : "middle" }, it.curto));
     const zona = s("rect", { class: "toque", x: passo * k, y: 0, width: passo, height: base });
     const abre = () => {
       dica.replaceChildren(); const b = document.createElement("strong"); b.textContent = it.rotulo; dica.append(b);
@@ -56,7 +56,7 @@ export function pedraEMoeda(mm, moeda, nomeMoeda, corPedra) {
   const maior = Math.max(mm, moeda), e = Math.min(3.1, 128 / maior), R = (mm * e) / 2, r = (moeda * e) / 2, H = Math.max(R, r) * 2 + 26, W = (R + r) * 2 + 18, cy = Math.max(R, r) + 2;
   const g = s("svg", { viewBox: `0 0 ${Math.max(W, 130)} ${H}`, width: Math.max(W, 130), role: "img", "aria-label": `${num(mm / 10, 1)} cm; ${nomeMoeda}` });
   g.append(s("circle", { cx: R + 1, cy: cy + Math.max(R, r) - R, r: R, fill: corPedra }));
-  [0.72, 0.46, 0.22].forEach((f, i) => R > 9 && g.append(s("circle", { cx: R + 1 + R * 0.05 * i, cy: cy + Math.max(R, r) - R - R * 0.05 * i, r: R * f, fill: "none", stroke: "#fff", "stroke-opacity": 0.32, "stroke-width": 1.4 })));
-  g.append(s("circle", { cx: R * 2 + 14 + r, cy: cy + Math.max(R, r) - r, r, fill: "none", stroke: "#e6c98a", "stroke-width": 2 }), s("circle", { cx: R * 2 + 14 + r, cy: cy + Math.max(R, r) - r, r: r * 0.72, fill: "none", stroke: "#e6c98a", "stroke-width": 1, "stroke-opacity": 0.7 }));
+  [0.72, 0.46, 0.22].forEach((f, i) => R > 9 && g.append(s("circle", { cx: R + 1 + R * 0.05 * i, cy: cy + Math.max(R, r) - R - R * 0.05 * i, r: R * f, class: "camada", fill: "none", "stroke-width": 1.4 })));
+  g.append(s("circle", { cx: R * 2 + 14 + r, cy: cy + Math.max(R, r) - r, r, fill: "none", stroke: "#b9974a", "stroke-width": 2 }), s("circle", { cx: R * 2 + 14 + r, cy: cy + Math.max(R, r) - r, r: r * 0.72, fill: "none", stroke: "#b9974a", "stroke-width": 1, "stroke-opacity": 0.7 }));
   return g;
 }

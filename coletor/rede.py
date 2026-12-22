@@ -2,7 +2,7 @@
 import gzip, time, urllib.error, urllib.request
 
 # O INMET recusa clientes sem identificação. Este texto diz quem está consultando.
-AGENTE = "RadarGranizo/2.0 (+https://github.com/rjaco/radar-granizo)"
+AGENTE = "RadarGranizo/2.0 (+https://rjaco.github.io/radar-granizo/)"
 
 
 def baixar(url, tentativas=3, limite=90, binario=False):
