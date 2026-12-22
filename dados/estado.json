@@ -7,15 +7,15 @@
    "erro": "https://apiprevmet3.inmet.gov.br/avisos/ativos: <urlopen error timed out>"
   },
   "Aeroportos": {
-   "ultimo_ok": "2026-12-21T06:22-03:00",
-   "ok": false,
-   "detalhe": "",
-   "erro": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py: <urlopen error [Errno 101] Network is unreachable>"
+   "ultimo_ok": "2026-12-21T22:39-03:00",
+   "ok": true,
+   "detalhe": "0 com granizo nos últimos 3 dias",
+   "erro": null
   },
   "Notícias": {
-   "ultimo_ok": "2026-12-21T16:18-03:00",
+   "ultimo_ok": "2026-12-21T22:39-03:00",
    "ok": true,
-   "detalhe": "37 de 39 jornais lidos",
+   "detalhe": "38 de 39 jornais lidos",
    "erro": null
   }
  },
@@ -24,5 +24,5 @@
   "56781"
  ],
  "inicio_arquivo_avisos": "2026-12-16",
- "salvo_em": "2026-12-21T16:18-03:00"
+ "salvo_em": "2026-12-21T22:39-03:00"
 }
