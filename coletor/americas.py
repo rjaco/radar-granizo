@@ -1,5 +1,5 @@
 """Avisos da Argentina e do Paraguai (direto) e do México e demais países pelo índice mundial da OMM."""
-import json, re, time
+import json, re
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
@@ -41,17 +41,20 @@ def ler_cap(corpo, pais, agora):
             "orgao": v(i, "senderName"), "url": SITE[pais], "geo": {"type": "MultiPolygon", "coordinates": partes} if partes else None}
 
 
-def avisos_cap(pais, agora):
-    itens, corpo = [], baixar(CAP[pais], limite=60)
-    if "<item>" not in corpo and len(corpo) > 5000:        # às vezes o arquivo é lido no meio da troca
-        time.sleep(8)
-        corpo = baixar(CAP[pais], limite=60)
-        if "<item>" not in corpo:
-            raise RuntimeError("a lista de avisos veio sem itens")
-    for item in re.findall(r"<item>.*?</item>", corpo, re.S):
-        link = re.search(r"<link>\s*(.*?)\s*</link>", item, re.S)
-        if link and TROVOADA.search(simples(item)):
+def listar_cap(corpo):
+    """Endereços dos avisos de tempestade. O servidor argentino responde ora em RSS, ora na versão HTML da mesma lista."""
+    itens = []
+    for item in re.split(r'<item>|<div class="item">', corpo)[1:]:
+        link = re.search(r"<link>\s*(.*?)\s*</link>", item, re.S) or re.search(r'href="([^"]+\.xml)"', item)
+        if link and link.group(1).startswith("http") and TROVOADA.search(simples(item)):
             itens.append(link.group(1))
+    if not itens and "<rss" not in corpo and 'class="item"' not in corpo:
+        raise RuntimeError("a lista de avisos mudou de formato")
+    return itens
+
+
+def avisos_cap(pais, agora):
+    itens = listar_cap(baixar(CAP[pais], limite=60))
     def um(u):
         try:
             return ler_cap(baixar(u, tentativas=2, limite=40), pais, agora)

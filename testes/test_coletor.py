@@ -166,6 +166,14 @@ class Americas(unittest.TestCase):
         self.assertTrue(dentro(25.67, -100.31, a[0]["geo"]))      # Monterrey
 
 
+    def test_lista_argentina_em_rss_e_em_html(self):
+        rss = "<rss><item><title>Tormentas</title><link>https://a/1.xml</link><description>granizo</description></item><item><title>Viento</title><link>https://a/2.xml</link></item></rss>"
+        pagina = '<html><div class="item"><div class="titulo">Tormentas</div><a href="https://a/1.xml">Ver</a></div><div class="item">Viento<a href="https://a/2.xml">Ver</a></div></html>'
+        self.assertEqual((americas.listar_cap(rss), americas.listar_cap(pagina)), (["https://a/1.xml"], ["https://a/1.xml"]))
+        with self.assertRaises(RuntimeError):
+            americas.listar_cap("<html>manutenção</html>")
+
+
 class NoticiasDoMundo(unittest.TestCase):
     def test_caiu(self):
         for lingua, t in (("spa", "Cae tormenta con granizo en Saltillo y la región"), ("eng", "Parts of Calgary hit with heavy rain, hail"), ("deu", "Hagel und Sturm richten in Offenbach große Schäden an"),
