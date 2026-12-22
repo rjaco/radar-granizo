@@ -25,7 +25,7 @@ jobs:
     timeout-minutes: 25
     environment:
       name: github-pages
-      url: ${{ steps.publicar.outputs.page_url }}
+      url: ${{ steps.primeira.outputs.page_url || steps.segunda.outputs.page_url }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -53,7 +53,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
-      - id: publicar
+      - id: primeira
+        continue-on-error: true   # às vezes o GitHub ainda não enxerga o arquivo que acabou de receber
+        uses: actions/deploy-pages@v4
+      - if: steps.primeira.outcome == 'failure'
+        run: sleep 45
+      - id: segunda
+        if: steps.primeira.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
       - name: Avisar se a coleta falhou
