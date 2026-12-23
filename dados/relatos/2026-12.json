@@ -317,14 +317,21 @@
 {"id":"aeroporto-SAOC-2026-12-23","data":"2026-12-23","hora":"06:10","pais":"AR","lugar":"Rio Cuarto","lat":-33.117,"lon":-64.233,"fonte":"aeroporto","boletim":"SAOC 230910Z 36012KT 4000 TSSHGRRA BKN008 BKN040 FEW045CB 19/18 Q1002"},
 {"id":"aeroporto-SAZR-2026-12-23","data":"2026-12-23","hora":"00:00","pais":"AR","lugar":"Santa Rosa","lat":-36.567,"lon":-64.267,"fonte":"aeroporto","boletim":"SAZR 230300Z 17009KT 0400 R19/0700 -TSGRRA BKN035 FEW060CB BKN100 18/18 Q1001"},
 {"id":"cocorahs-202612230630-29.69--97.99","data":"2026-12-23","hora":"00:30","pais":"US","uf":"TX","lugar":"Seguin","lat":29.69,"lon":-97.99,"mm":19,"fonte":"cocorahs"},
+{"id":"cocorahs-202612231400-29.87--89.99","data":"2026-12-23","hora":"08:00","pais":"US","uf":"LA","lugar":"Belle Chasse","lat":29.87,"lon":-89.99,"mm":22,"fonte":"cocorahs"},
 {"id":"noticia-AR-santafe-2026-12-23","data":"2026-12-23","pais":"AR","uf":"Santa Fe","lugar":"Santa Fe","lat":-31.649,"lon":-60.709,"fonte":"noticia","aprox":true,"links":[{"t":"Tormenta eléctrica, lluvia, granizo y cortes de luz: el impacto en Santa Fe y la región","u":"https://www.unosantafe.com.ar/santa-fe/tormenta-electrica-lluvia-granizo-y-cortes-luz-el-impacto-santa-fe-y-la-region-n10299103.html","v":"unosantafe.com.ar"}]},
 {"id":"noticia-BO-lapaz-2026-12-23","data":"2026-12-23","pais":"BO","uf":"La Paz Department","lugar":"La Paz","lat":-16.5,"lon":-68.15,"fonte":"noticia","aprox":true,"links":[{"t":"Luis Revilla reporta cerca de 300 familias afectadas por la granizada en Irupana, en los Yungas de La Paz","u":"https://fmbolivia.com.bo/los-yungas/luis-revilla-reporta-cerca-de-300-familias-afectadas-por-la-granizada-en-irupana-en-los-yungas-de-la-paz-22148","v":"fmbolivia.com.bo"}]},
 {"id":"nws-202612230630-29.69--97.99","data":"2026-12-23","hora":"00:30","pais":"US","uf":"TX","lugar":"Geronimo","lat":29.69,"lon":-97.99,"mm":19,"fonte":"nws","condado":"Guadalupe"},
 {"id":"nws-202612230640-29.71--97.87","data":"2026-12-23","hora":"00:40","pais":"US","uf":"TX","lugar":"Kingsbury","lat":29.71,"lon":-97.87,"mm":25,"fonte":"nws","condado":"Guadalupe"},
 {"id":"nws-202612230656-29.70--97.65","data":"2026-12-23","hora":"00:56","pais":"US","uf":"TX","lugar":"Luling","lat":29.7,"lon":-97.65,"mm":25,"fonte":"nws","condado":"Caldwell"},
 {"id":"nws-202612230656-30.02--97.20","data":"2026-12-23","hora":"00:56","pais":"US","uf":"TX","lugar":"Buescher State Par","lat":30.02,"lon":-97.2,"mm":32,"fonte":"nws","condado":"Bastrop"},
+{"id":"nws-202612230700-30.01--97.15","data":"2026-12-23","hora":"01:00","pais":"US","uf":"TX","lugar":"Smithville","lat":30.01,"lon":-97.15,"mm":64,"fonte":"nws","condado":"Bastrop"},
 {"id":"nws-202612230700-30.01--97.17","data":"2026-12-23","hora":"01:00","pais":"US","uf":"TX","lugar":"Smithville","lat":30.01,"lon":-97.17,"mm":44,"fonte":"nws","condado":"Bastrop"},
 {"id":"nws-202612230820-29.97--95.69","data":"2026-12-23","hora":"02:20","pais":"US","uf":"TX","lugar":"Cypress","lat":29.97,"lon":-95.69,"mm":6,"fonte":"nws","condado":"Harris"},
 {"id":"nws-202612230832-29.98--95.66","data":"2026-12-23","hora":"02:32","pais":"US","uf":"TX","lugar":"Cypress","lat":29.98,"lon":-95.66,"mm":18,"fonte":"nws","condado":"Harris"},
-{"id":"nws-202612230844-29.92--95.51","data":"2026-12-23","hora":"02:44","pais":"US","uf":"TX","lugar":"Jersey Village","lat":29.92,"lon":-95.51,"mm":25,"fonte":"nws","condado":"Harris"}
+{"id":"nws-202612230844-29.92--95.51","data":"2026-12-23","hora":"02:44","pais":"US","uf":"TX","lugar":"Jersey Village","lat":29.92,"lon":-95.51,"mm":25,"fonte":"nws","condado":"Harris"},
+{"id":"nws-202612231456-31.14--93.26","data":"2026-12-23","hora":"08:56","pais":"US","uf":"LA","lugar":"Leesville","lat":31.14,"lon":-93.26,"mm":32,"fonte":"nws","condado":"Vernon"},
+{"id":"nws-202612231620-31.14--83.42","data":"2026-12-23","hora":"11:20","pais":"US","uf":"GA","lugar":"Adel","lat":31.14,"lon":-83.42,"mm":25,"fonte":"nws","condado":"Cook"},
+{"id":"nws-202612231641-31.06--92.05","data":"2026-12-23","hora":"10:41","pais":"US","uf":"LA","lugar":"Mansura","lat":31.06,"lon":-92.05,"mm":18,"fonte":"nws","condado":"Avoyelles"},
+{"id":"nws-202612231715-31.57--91.44","data":"2026-12-23","hora":"11:15","pais":"US","uf":"LA","lugar":"Vidalia","lat":31.57,"lon":-91.44,"mm":22,"fonte":"nws","condado":"Concordia"},
+{"id":"nws-202612231958-31.04--82.02","data":"2026-12-23","hora":"14:58","pais":"US","uf":"GA","lugar":"Winokur","lat":31.04,"lon":-82.02,"mm":18,"fonte":"nws","condado":"Charlton"}
 ]
