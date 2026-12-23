@@ -19,11 +19,18 @@
 {"id":"tempestade-SBRB-2026-12-21","data":"2026-12-21","hora":"15:00","pais":"BR","uf":"AC","lugar":"Rio Branco","lat":-10,"lon":-67.8,"fonte":"aeroporto","ibge":1200401},
 {"id":"tempestade-YNWN-2026-12-21","data":"2026-12-21","hora":"16:48","pais":"AU","lugar":"Newman","lat":-23.418,"lon":119.803,"fonte":"aeroporto","rajada":80},
 {"id":"tempestade-CDS-2026-12-22","data":"2026-12-22","hora":"15:09","pais":"US","uf":"TX","lugar":"Childress Municipal","lat":34.434,"lon":-100.288,"fonte":"aeroporto","rajada":106},
+{"id":"tempestade-CSM-2026-12-22","data":"2026-12-22","hora":"16:53","pais":"US","uf":"OK","lugar":"Clinton-Sherman","lat":35.34,"lon":-99.201,"fonte":"aeroporto","rajada":74},
+{"id":"tempestade-FDR-2026-12-22","data":"2026-12-22","hora":"16:53","pais":"US","uf":"OK","lugar":"Frederick","lat":34.353,"lon":-98.988,"fonte":"aeroporto","rajada":85},
+{"id":"tempestade-GOK-2026-12-22","data":"2026-12-22","hora":"19:20","pais":"US","uf":"OK","lugar":"Guthrie","lat":35.85,"lon":-97.416,"fonte":"aeroporto","rajada":76},
+{"id":"tempestade-HBR-2026-12-22","data":"2026-12-22","hora":"16:53","pais":"US","uf":"OK","lugar":"Hobart Municipal","lat":34.991,"lon":-99.051,"fonte":"aeroporto","rajada":81},
+{"id":"tempestade-JWG-2026-12-22","data":"2026-12-22","hora":"17:55","pais":"US","uf":"OK","lugar":"Watonga","lat":35.865,"lon":-98.421,"fonte":"aeroporto","rajada":85},
 {"id":"tempestade-LBB-2026-12-22","data":"2026-12-22","hora":"13:37","pais":"US","uf":"TX","lugar":"Lubbock Intl Arpt","lat":33.664,"lon":-101.823,"fonte":"aeroporto","rajada":122},
 {"id":"tempestade-LTS-2026-12-22","data":"2026-12-22","hora":"16:17","pais":"US","uf":"OK","lugar":"Altus Afb","lat":34.667,"lon":-99.267,"fonte":"aeroporto","rajada":89},
 {"id":"tempestade-PVW-2026-12-22","data":"2026-12-22","hora":"12:55","pais":"US","uf":"TX","lugar":"Plainview","lat":34.168,"lon":-101.717,"fonte":"aeroporto","rajada":89},
 {"id":"tempestade-SBFI-2026-12-22","data":"2026-12-22","hora":"12:00","pais":"BR","uf":"PR","lugar":"Foz Do Iguacu","lat":-25.517,"lon":-54.583,"fonte":"aeroporto","ibge":4108304,"rajada":48},
 {"id":"tempestade-SBGR-2026-12-22","data":"2026-12-22","hora":"16:00","pais":"BR","uf":"SP","lugar":"Sao Paulo","lat":-23.432,"lon":-46.469,"fonte":"aeroporto","ibge":3518800},
+{"id":"tempestade-SBKP-2026-12-22","data":"2026-12-22","hora":"20:25","pais":"BR","uf":"SP","lugar":"Campinas","lat":-23.007,"lon":-47.135,"fonte":"aeroporto","ibge":3520509,"rajada":43},
+{"id":"tempestade-SBRB-2026-12-22","data":"2026-12-22","hora":"20:00","pais":"BR","uf":"AC","lugar":"Rio Branco","lat":-10,"lon":-67.8,"fonte":"aeroporto","ibge":1200401},
 {"id":"tempestade-SBSM-2026-12-22","data":"2026-12-22","hora":"06:00","pais":"BR","uf":"RS","lugar":"Santa Maria","lat":-29.711,"lon":-53.688,"fonte":"aeroporto","ibge":4320651,"rajada":96},
 {"id":"tempestade-YPWR-2026-12-22","data":"2026-12-22","hora":"15:30","pais":"AU","lugar":"Woomera","lat":-31.156,"lon":136.805,"fonte":"aeroporto","rajada":111}
 ]
