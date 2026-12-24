@@ -335,5 +335,6 @@
 {"id":"nws-202612231620-31.14--83.42","data":"2026-12-23","hora":"11:20","pais":"US","uf":"GA","lugar":"Adel","lat":31.14,"lon":-83.42,"mm":25,"fonte":"nws","condado":"Cook"},
 {"id":"nws-202612231641-31.06--92.05","data":"2026-12-23","hora":"10:41","pais":"US","uf":"LA","lugar":"Mansura","lat":31.06,"lon":-92.05,"mm":18,"fonte":"nws","condado":"Avoyelles"},
 {"id":"nws-202612231715-31.57--91.44","data":"2026-12-23","hora":"11:15","pais":"US","uf":"LA","lugar":"Vidalia","lat":31.57,"lon":-91.44,"mm":22,"fonte":"nws","condado":"Concordia"},
-{"id":"nws-202612231958-31.04--82.02","data":"2026-12-23","hora":"14:58","pais":"US","uf":"GA","lugar":"Winokur","lat":31.04,"lon":-82.02,"mm":18,"fonte":"nws","condado":"Charlton"}
+{"id":"nws-202612231958-31.04--82.02","data":"2026-12-23","hora":"14:58","pais":"US","uf":"GA","lugar":"Winokur","lat":31.04,"lon":-82.02,"mm":18,"fonte":"nws","condado":"Charlton"},
+{"id":"aeroporto-SUMO-2026-12-24","data":"2026-12-24","hora":"06:00","pais":"UY","lugar":"Melo - Cerro Largo","lat":-32.337,"lon":-54.217,"fonte":"aeroporto","boletim":"SUMO 240900Z AUTO 17016KT 1000 +SHRAGR SCT005/// BKN019/// BKN027/// 21/20 Q1006"}
 ]
