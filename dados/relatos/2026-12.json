@@ -314,6 +314,7 @@
 {"id":"nws-202612230313-33.22--96.73","data":"2026-12-22","hora":"21:13","pais":"US","uf":"TX","lugar":"Prosper","lat":33.22,"lon":-96.73,"mm":25,"fonte":"nws","condado":"Collin"},
 {"id":"nws-202612230330-29.91--90.14","data":"2026-12-22","hora":"21:30","pais":"US","uf":"LA","lugar":"Westwego","lat":29.91,"lon":-90.14,"mm":25,"fonte":"nws","condado":"Jefferson"},
 {"id":"aeroporto-EGPF-2026-12-23","data":"2026-12-23","hora":"11:50","pais":"GB","lugar":"Glasgow","lat":55.872,"lon":-4.433,"fonte":"aeroporto","rajada":67,"boletim":"EGPF 231150Z AUTO 26024G36KT 6000 SHGR SCT017/// BKN027/// BKN039/// //////CB 11/09 Q1003 RERA"},
+{"id":"aeroporto-PACV-2026-12-23","data":"2026-12-23","hora":"20:07","pais":"US","uf":"AK","lugar":"Cordova/Mile 13","lat":60.489,"lon":-145.451,"fonte":"aeroporto","boletim":"PACV 240507Z COR 11006KT 10SM R27/P6000FT GR SCT020 BKN030 OVC037 02/01 A2886 RMK A02 GRB06 GR 1/4 P0000 I1000 T00220006"},
 {"id":"aeroporto-SAOC-2026-12-23","data":"2026-12-23","hora":"06:10","pais":"AR","lugar":"Rio Cuarto","lat":-33.117,"lon":-64.233,"fonte":"aeroporto","boletim":"SAOC 230910Z 36012KT 4000 TSSHGRRA BKN008 BKN040 FEW045CB 19/18 Q1002"},
 {"id":"aeroporto-SAZR-2026-12-23","data":"2026-12-23","hora":"00:00","pais":"AR","lugar":"Santa Rosa","lat":-36.567,"lon":-64.267,"fonte":"aeroporto","boletim":"SAZR 230300Z 17009KT 0400 R19/0700 -TSGRRA BKN035 FEW060CB BKN100 18/18 Q1001"},
 {"id":"cocorahs-202612230600-29.52--98.73","data":"2026-12-23","hora":"00:00","pais":"US","uf":"TX","lugar":"Helotes","lat":29.52,"lon":-98.73,"fonte":"cocorahs"},
