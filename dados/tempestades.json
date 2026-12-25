@@ -59,5 +59,7 @@
 {"id":"tempestade-SBRP-2026-12-24","data":"2026-12-24","hora":"20:48","pais":"BR","uf":"SP","lugar":"Ribeirao Preto","lat":-21.134,"lon":-47.774,"fonte":"aeroporto","ibge":3543402},
 {"id":"tempestade-SBSM-2026-12-24","data":"2026-12-24","hora":"11:00","pais":"BR","uf":"RS","lugar":"Santa Maria","lat":-29.711,"lon":-53.688,"fonte":"aeroporto","ibge":4320651,"rajada":78},
 {"id":"tempestade-SURV-2026-12-24","data":"2026-12-24","hora":"08:25","pais":"UY","lugar":"Rivera","lat":-30.897,"lon":-55.543,"fonte":"aeroporto","rajada":78},
+{"id":"tempestade-SBBU-2026-12-25","data":"2026-12-25","hora":"17:00","pais":"BR","uf":"SP","lugar":"Bauru","lat":-22.345,"lon":-49.054,"fonte":"aeroporto","ibge":3506003,"rajada":50},
+{"id":"tempestade-SBSM-2026-12-25","data":"2026-12-25","hora":"12:05","pais":"BR","uf":"RS","lugar":"Santa Maria","lat":-29.711,"lon":-53.688,"fonte":"aeroporto","ibge":4320651,"rajada":48},
 {"id":"tempestade-YWLM-2026-12-25","data":"2026-12-25","hora":"10:42","pais":"AU","lugar":"Newcastle","lat":-32.795,"lon":151.834,"fonte":"aeroporto","rajada":85}
 ]
