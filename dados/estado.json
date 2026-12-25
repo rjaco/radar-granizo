@@ -1,75 +1,75 @@
 {
  "fontes": {
   "inmet": {
-   "ultimo_ok": "2026-12-25T04:35-03:00",
+   "ultimo_ok": "2026-12-25T12:07-03:00",
    "ok": true,
-   "detalhe": 12,
+   "detalhe": 14,
    "erro": null
   },
   "aeroportos": {
-   "ultimo_ok": "2026-12-25T04:35-03:00",
+   "ultimo_ok": "2026-12-25T12:07-03:00",
    "ok": true,
    "detalhe": 0,
    "erro": null
   },
   "nws": {
-   "ultimo_ok": "2026-12-25T04:35-03:00",
+   "ultimo_ok": "2026-12-25T12:07-03:00",
    "ok": true,
    "detalhe": 76,
    "erro": null
   },
   "cocorahs": {
-   "ultimo_ok": "2026-12-25T04:35-03:00",
+   "ultimo_ok": "2026-12-25T12:07-03:00",
    "ok": true,
    "detalhe": 7,
    "erro": null
   },
   "dwd": {
-   "ultimo_ok": "2026-12-25T04:35-03:00",
+   "ultimo_ok": "2026-12-25T12:07-03:00",
    "ok": true,
    "detalhe": 0,
    "erro": null
   },
   "avisos_eua": {
-   "ultimo_ok": "2026-12-25T04:35-03:00",
+   "ultimo_ok": "2026-12-25T12:07-03:00",
    "ok": true,
    "detalhe": 0,
    "erro": null
   },
   "meteoalarm": {
-   "ultimo_ok": "2026-12-25T04:35-03:00",
+   "ultimo_ok": "2026-12-25T12:07-03:00",
    "ok": true,
-   "detalhe": 8,
+   "detalhe": 13,
    "erro": null
   },
   "smn_ar": {
-   "ultimo_ok": "2026-12-25T04:35-03:00",
+   "ultimo_ok": "2026-12-25T12:07-03:00",
    "ok": true,
-   "detalhe": 101,
+   "detalhe": 92,
    "erro": null
   },
   "dmh_py": {
-   "ultimo_ok": "2026-12-25T04:35-03:00",
+   "ultimo_ok": "2026-12-25T12:07-03:00",
    "ok": true,
    "detalhe": 0,
    "erro": null
   },
   "omm": {
-   "ultimo_ok": "2026-12-25T04:35-03:00",
+   "ultimo_ok": "2026-12-25T12:07-03:00",
    "ok": true,
-   "detalhe": 16,
+   "detalhe": 15,
    "erro": null
   },
   "jornais_br": {
-   "ultimo_ok": "2026-12-25T04:35-03:00",
+   "ultimo_ok": "2026-12-25T12:07-03:00",
    "ok": true,
-   "detalhe": 27,
+   "detalhe": 26,
    "erro": null
   },
   "gdelt": {
-   "ultimo_ok": "2026-12-25T04:35-03:00",
+   "ultimo_ok": "2026-12-25T12:07-03:00",
    "ok": true,
-   "detalhe": 8,
+   "detalhe": 4,
    "erro": null
   }
  },
@@ -77,21 +77,23 @@
   "56813",
   "56815",
   "56817",
-  "56836",
-  "56837",
-  "56840",
   "56842",
-  "56844",
-  "56845",
   "56846",
   "56848",
-  "56850"
+  "56850",
+  "56855",
+  "56857",
+  "56859",
+  "56861",
+  "56864",
+  "56865",
+  "56866"
  ],
  "inicio_arquivo_avisos": "2026-12-16",
- "salvo_em": "2026-12-25T04:35-03:00",
+ "salvo_em": "2026-12-25T12:07-03:00",
  "ate": {
-  "aeroportos": "2026-12-25T07:35+00:00",
-  "gdelt": "2026-12-25T07:45+00:00"
+  "aeroportos": "2026-12-25T15:07+00:00",
+  "gdelt": "2026-12-25T15:15+00:00"
  },
- "coletado_em": "2026-12-25T04:35-03:00"
+ "coletado_em": "2026-12-25T12:07-03:00"
 }
