@@ -63,5 +63,7 @@
 {"id":"tempestade-SBKP-2026-12-25","data":"2026-12-25","hora":"19:00","pais":"BR","uf":"SP","lugar":"Campinas","lat":-23.007,"lon":-47.135,"fonte":"aeroporto","ibge":3520509,"rajada":96},
 {"id":"tempestade-SBSM-2026-12-25","data":"2026-12-25","hora":"12:05","pais":"BR","uf":"RS","lugar":"Santa Maria","lat":-29.711,"lon":-53.688,"fonte":"aeroporto","ibge":4320651,"rajada":48},
 {"id":"tempestade-YWLM-2026-12-25","data":"2026-12-25","hora":"10:42","pais":"AU","lugar":"Newcastle","lat":-32.795,"lon":151.834,"fonte":"aeroporto","rajada":85},
-{"id":"tempestade-SAAV-2026-12-26","data":"2026-12-26","hora":"03:00","pais":"AR","lugar":"Santa Fe","lat":-31.712,"lon":-60.812,"fonte":"aeroporto","rajada":74}
+{"id":"tempestade-SAAV-2026-12-26","data":"2026-12-26","hora":"03:00","pais":"AR","lugar":"Santa Fe","lat":-31.712,"lon":-60.812,"fonte":"aeroporto","rajada":74},
+{"id":"tempestade-SARL-2026-12-26","data":"2026-12-26","hora":"06:00","pais":"AR","lugar":"Paso De Los Libres","lat":-29.689,"lon":-57.152,"fonte":"aeroporto","rajada":78},
+{"id":"tempestade-YBRM-2026-12-26","data":"2026-12-26","hora":"15:21","pais":"AU","lugar":"Broome","lat":-17.948,"lon":122.235,"fonte":"aeroporto","rajada":80}
 ]
