@@ -67,5 +67,8 @@
 {"id":"tempestade-SARL-2026-12-26","data":"2026-12-26","hora":"06:00","pais":"AR","lugar":"Paso De Los Libres","lat":-29.689,"lon":-57.152,"fonte":"aeroporto","rajada":78},
 {"id":"tempestade-SBMG-2026-12-26","data":"2026-12-26","hora":"16:00","pais":"BR","uf":"PR","lugar":"Maringa","lat":-23.417,"lon":-51.95,"fonte":"aeroporto","ibge":4115200,"rajada":76},
 {"id":"tempestade-SBMN-2026-12-26","data":"2026-12-26","hora":"11:00","pais":"BR","uf":"AM","lugar":"Manaus","lat":-3.146,"lon":-59.986,"fonte":"aeroporto","ibge":1302603},
-{"id":"tempestade-YBRM-2026-12-26","data":"2026-12-26","hora":"15:21","pais":"AU","lugar":"Broome","lat":-17.948,"lon":122.235,"fonte":"aeroporto","rajada":80}
+{"id":"tempestade-YBRM-2026-12-26","data":"2026-12-26","hora":"15:21","pais":"AU","lugar":"Broome","lat":-17.948,"lon":122.235,"fonte":"aeroporto","rajada":80},
+{"id":"tempestade-SBGM-2026-12-27","data":"2026-12-27","hora":"15:00","pais":"BR","uf":"RO","lugar":"Guajara-mirim","lat":-10.786,"lon":-65.285,"fonte":"aeroporto","ibge":1100106},
+{"id":"tempestade-SBGW-2026-12-27","data":"2026-12-27","hora":"15:00","pais":"BR","uf":"SP","lugar":"Guaratingueta","lat":-22.792,"lon":-45.205,"fonte":"aeroporto","ibge":3518404,"rajada":70},
+{"id":"tempestade-SBSJ-2026-12-27","data":"2026-12-27","hora":"14:22","pais":"BR","uf":"SP","lugar":"Sao Jose Dos Campos","lat":-23.229,"lon":-45.861,"fonte":"aeroporto","ibge":3549904,"rajada":63}
 ]
