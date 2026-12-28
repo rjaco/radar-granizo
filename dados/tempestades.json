@@ -68,10 +68,12 @@
 {"id":"tempestade-SBMG-2026-12-26","data":"2026-12-26","hora":"16:00","pais":"BR","uf":"PR","lugar":"Maringa","lat":-23.417,"lon":-51.95,"fonte":"aeroporto","ibge":4115200,"rajada":76},
 {"id":"tempestade-SBMN-2026-12-26","data":"2026-12-26","hora":"11:00","pais":"BR","uf":"AM","lugar":"Manaus","lat":-3.146,"lon":-59.986,"fonte":"aeroporto","ibge":1302603},
 {"id":"tempestade-YBRM-2026-12-26","data":"2026-12-26","hora":"15:21","pais":"AU","lugar":"Broome","lat":-17.948,"lon":122.235,"fonte":"aeroporto","rajada":80},
+{"id":"tempestade-HSE-2026-12-27","data":"2026-12-27","hora":"23:02","pais":"US","uf":"NC","lugar":"Hatteras_","lat":35.232,"lon":-75.623,"fonte":"aeroporto","rajada":89},
 {"id":"tempestade-SBCG-2026-12-27","data":"2026-12-27","hora":"22:31","pais":"BR","uf":"MS","lugar":"Campo Grande","lat":-20.469,"lon":-54.672,"fonte":"aeroporto","ibge":5002704},
 {"id":"tempestade-SBGM-2026-12-27","data":"2026-12-27","hora":"15:00","pais":"BR","uf":"RO","lugar":"Guajara-mirim","lat":-10.786,"lon":-65.285,"fonte":"aeroporto","ibge":1100106},
 {"id":"tempestade-SBGW-2026-12-27","data":"2026-12-27","hora":"15:00","pais":"BR","uf":"SP","lugar":"Guaratingueta","lat":-22.792,"lon":-45.205,"fonte":"aeroporto","ibge":3518404,"rajada":70},
 {"id":"tempestade-SBKP-2026-12-27","data":"2026-12-27","hora":"17:26","pais":"BR","uf":"SP","lugar":"Campinas","lat":-23.007,"lon":-47.135,"fonte":"aeroporto","ibge":3520509},
 {"id":"tempestade-SBSJ-2026-12-27","data":"2026-12-27","hora":"14:22","pais":"BR","uf":"SP","lugar":"Sao Jose Dos Campos","lat":-23.229,"lon":-45.861,"fonte":"aeroporto","ibge":3549904,"rajada":63},
-{"id":"tempestade-SBSR-2026-12-27","data":"2026-12-27","hora":"20:00","pais":"BR","uf":"SP","lugar":"Sao Jose Do Rio Preto","lat":-20.817,"lon":-49.407,"fonte":"aeroporto","ibge":3549805}
+{"id":"tempestade-SBSR-2026-12-27","data":"2026-12-27","hora":"20:00","pais":"BR","uf":"SP","lugar":"Sao Jose Do Rio Preto","lat":-20.817,"lon":-49.407,"fonte":"aeroporto","ibge":3549805},
+{"id":"tempestade-HSE-2026-12-28","data":"2026-12-28","hora":"00:09","pais":"US","uf":"NC","lugar":"Hatteras_","lat":35.232,"lon":-75.623,"fonte":"aeroporto","rajada":78}
 ]
