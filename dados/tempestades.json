@@ -75,5 +75,6 @@
 {"id":"tempestade-SBKP-2026-12-27","data":"2026-12-27","hora":"17:26","pais":"BR","uf":"SP","lugar":"Campinas","lat":-23.007,"lon":-47.135,"fonte":"aeroporto","ibge":3520509},
 {"id":"tempestade-SBSJ-2026-12-27","data":"2026-12-27","hora":"14:22","pais":"BR","uf":"SP","lugar":"Sao Jose Dos Campos","lat":-23.229,"lon":-45.861,"fonte":"aeroporto","ibge":3549904,"rajada":63},
 {"id":"tempestade-SBSR-2026-12-27","data":"2026-12-27","hora":"20:00","pais":"BR","uf":"SP","lugar":"Sao Jose Do Rio Preto","lat":-20.817,"lon":-49.407,"fonte":"aeroporto","ibge":3549805},
+{"id":"tempestade-ENOA-2026-12-28","data":"2026-12-28","hora":"18:50","pais":"NO","lugar":"Oseberg","lat":60.492,"lon":2.827,"fonte":"aeroporto","rajada":89},
 {"id":"tempestade-HSE-2026-12-28","data":"2026-12-28","hora":"00:09","pais":"US","uf":"NC","lugar":"Hatteras_","lat":35.232,"lon":-75.623,"fonte":"aeroporto","rajada":78}
 ]
