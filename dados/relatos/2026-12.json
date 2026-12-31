@@ -419,5 +419,10 @@
 {"id":"nws-202612301836-40.72--124.18","data":"2026-12-30","hora":"10:36","pais":"US","uf":"CA","lugar":"Humboldt Hill","lat":40.72,"lon":-124.18,"mm":3,"fonte":"nws","condado":"Humboldt"},
 {"id":"nws-202612302050-40.76--124.18","data":"2026-12-30","hora":"12:50","pais":"US","uf":"CA","lugar":"Bayview","lat":40.76,"lon":-124.18,"mm":6,"fonte":"nws","condado":"Humboldt"},
 {"id":"nws-202612302055-40.78--124.13","data":"2026-12-30","hora":"12:55","pais":"US","uf":"CA","lugar":"Myrtletown","lat":40.78,"lon":-124.13,"mm":6,"fonte":"nws","condado":"Humboldt"},
+{"id":"nws-202612302057-40.46--123.52","data":"2026-12-30","hora":"12:57","pais":"US","uf":"CA","lugar":"Dinsmore","lat":40.46,"lon":-123.52,"mm":6,"fonte":"nws","condado":"Trinity"},
+{"id":"nws-202612302113-40.96--124.10","data":"2026-12-30","hora":"13:13","pais":"US","uf":"CA","lugar":"Arcata Arpt","lat":40.96,"lon":-124.1,"mm":6,"fonte":"nws","condado":"Humboldt"},
+{"id":"nws-202612302119-41.63--124.12","data":"2026-12-30","hora":"13:19","pais":"US","uf":"CA","lugar":"Requa","lat":41.63,"lon":-124.12,"mm":6,"fonte":"nws","condado":"Del Norte"},
+{"id":"nws-202612310016-40.48--123.71","data":"2026-12-30","hora":"16:16","pais":"US","uf":"CA","lugar":"Bridgeville","lat":40.48,"lon":-123.71,"mm":6,"fonte":"nws","condado":"Humboldt"},
+{"id":"aeroporto-ENOA-2026-12-31","data":"2026-12-31","hora":"00:50","pais":"NO","lugar":"Oseberg","lat":60.492,"lon":2.827,"fonte":"aeroporto","rajada":37,"boletim":"ENOA 302350Z 16010G20KT 140V220 8000 SHGR BKN010CB 03/02 Q0983 W///S4"},
 {"id":"aeroporto-WMAU-2026-12-31","data":"2026-12-31","hora":"05:00","pais":"MY","lugar":"Mersing","lat":2.45,"lon":103.833,"fonte":"aeroporto","boletim":"WMAU 302100Z 26005KT 230V290 8000 -TSGR FEW003 SCT025 25/24 Q1010"}
 ]
