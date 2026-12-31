@@ -426,6 +426,9 @@
 {"id":"nws-202612310348-37.85--122.13","data":"2026-12-30","hora":"19:48","pais":"US","uf":"CA","lugar":"Moraga Town","lat":37.85,"lon":-122.13,"mm":6,"fonte":"nws","condado":"Contra Costa"},
 {"id":"nws-202612310435-37.88--122.46","data":"2026-12-30","hora":"20:35","pais":"US","uf":"CA","lugar":"Tiburon","lat":37.88,"lon":-122.46,"mm":6,"fonte":"nws","condado":"Marin"},
 {"id":"aeroporto-EGAC-2026-12-31","data":"2026-12-31","hora":"04:50","pais":"GB","lugar":"Belfast","lat":54.614,"lon":-5.873,"fonte":"aeroporto","boletim":"EGAC 310450Z AUTO 28006KT 240V340 7000 SHGR BKN011/// OVC018/// //////CB 03/01 Q0990"},
+{"id":"aeroporto-EGCC-2026-12-31","data":"2026-12-31","hora":"16:20","pais":"GB","lugar":"Manchester","lat":53.354,"lon":-2.275,"fonte":"aeroporto","boletim":"COR EGCC 311620Z 29013KT 9999 -SHGRRA SCT018 BKN029CB 06/03 Q0995 TEMPO SHRA"},
 {"id":"aeroporto-ENOA-2026-12-31","data":"2026-12-31","hora":"00:50","pais":"NO","lugar":"Oseberg","lat":60.492,"lon":2.827,"fonte":"aeroporto","rajada":37,"boletim":"ENOA 302350Z 16010G20KT 140V220 8000 SHGR BKN010CB 03/02 Q0983 W///S4"},
+{"id":"aeroporto-OICC-2026-12-31","data":"2026-12-31","hora":"12:00","pais":"IR","lugar":"Bakhtaran","lat":34.346,"lon":47.158,"fonte":"aeroporto","boletim":"OICC 310830Z 26010KT 9999 GR SCT030CB BKN040 BKN070 05/01 Q1018 A3008"},
+{"id":"aeroporto-U16-2026-12-31","data":"2026-12-31","hora":"04:21","pais":"US","uf":"UT","lugar":"Eagle View","lat":41.05,"lon":-113.067,"fonte":"aeroporto","boletim":"KU16 311121Z AUTO 22015KT 10SM GR FEW030 FEW043 SCT050 BKN065 07/02 A2978 RMK AO2 GRB21 SLP066"},
 {"id":"aeroporto-WMAU-2026-12-31","data":"2026-12-31","hora":"05:00","pais":"MY","lugar":"Mersing","lat":2.45,"lon":103.833,"fonte":"aeroporto","boletim":"WMAU 302100Z 26005KT 230V290 8000 -TSGR FEW003 SCT025 25/24 Q1010"}
 ]
