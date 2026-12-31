@@ -86,5 +86,7 @@
 {"id":"tempestade-SBFI-2026-12-30","data":"2026-12-30","hora":"15:42","pais":"BR","uf":"PR","lugar":"Foz Do Iguacu","lat":-25.517,"lon":-54.583,"fonte":"aeroporto","ibge":4108304,"rajada":87},
 {"id":"tempestade-SBPA-2026-12-30","data":"2026-12-30","hora":"16:17","pais":"BR","uf":"RS","lugar":"Porto Alegre","lat":-29.994,"lon":-51.171,"fonte":"aeroporto","ibge":4314902,"rajada":107},
 {"id":"tempestade-SGEN-2026-12-30","data":"2026-12-30","hora":"14:43","pais":"PY","lugar":"Encarnacion","lat":-27.3,"lon":-55.9,"fonte":"aeroporto","rajada":80},
-{"id":"tempestade-SGES-2026-12-30","data":"2026-12-30","hora":"15:40","pais":"PY","lugar":"Ciudad del Este","lat":-25.456,"lon":-54.844,"fonte":"aeroporto","rajada":81}
+{"id":"tempestade-SGES-2026-12-30","data":"2026-12-30","hora":"15:40","pais":"PY","lugar":"Ciudad del Este","lat":-25.456,"lon":-54.844,"fonte":"aeroporto","rajada":81},
+{"id":"tempestade-SLVR-2026-12-31","data":"2026-12-31","hora":"02:21","pais":"BO","lugar":"Santa Cruz","lat":-17.645,"lon":-63.135,"fonte":"aeroporto","rajada":74},
+{"id":"tempestade-YPTN-2026-12-31","data":"2026-12-31","hora":"17:35","pais":"AU","lugar":"Katherine","lat":-14.523,"lon":132.383,"fonte":"aeroporto","rajada":80}
 ]

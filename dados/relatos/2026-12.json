@@ -423,6 +423,9 @@
 {"id":"nws-202612302113-40.96--124.10","data":"2026-12-30","hora":"13:13","pais":"US","uf":"CA","lugar":"Arcata Arpt","lat":40.96,"lon":-124.1,"mm":6,"fonte":"nws","condado":"Humboldt"},
 {"id":"nws-202612302119-41.63--124.12","data":"2026-12-30","hora":"13:19","pais":"US","uf":"CA","lugar":"Requa","lat":41.63,"lon":-124.12,"mm":6,"fonte":"nws","condado":"Del Norte"},
 {"id":"nws-202612310016-40.48--123.71","data":"2026-12-30","hora":"16:16","pais":"US","uf":"CA","lugar":"Bridgeville","lat":40.48,"lon":-123.71,"mm":6,"fonte":"nws","condado":"Humboldt"},
+{"id":"nws-202612310348-37.85--122.13","data":"2026-12-30","hora":"19:48","pais":"US","uf":"CA","lugar":"Moraga Town","lat":37.85,"lon":-122.13,"mm":6,"fonte":"nws","condado":"Contra Costa"},
+{"id":"nws-202612310435-37.88--122.46","data":"2026-12-30","hora":"20:35","pais":"US","uf":"CA","lugar":"Tiburon","lat":37.88,"lon":-122.46,"mm":6,"fonte":"nws","condado":"Marin"},
+{"id":"aeroporto-EGAC-2026-12-31","data":"2026-12-31","hora":"04:50","pais":"GB","lugar":"Belfast","lat":54.614,"lon":-5.873,"fonte":"aeroporto","boletim":"EGAC 310450Z AUTO 28006KT 240V340 7000 SHGR BKN011/// OVC018/// //////CB 03/01 Q0990"},
 {"id":"aeroporto-ENOA-2026-12-31","data":"2026-12-31","hora":"00:50","pais":"NO","lugar":"Oseberg","lat":60.492,"lon":2.827,"fonte":"aeroporto","rajada":37,"boletim":"ENOA 302350Z 16010G20KT 140V220 8000 SHGR BKN010CB 03/02 Q0983 W///S4"},
 {"id":"aeroporto-WMAU-2026-12-31","data":"2026-12-31","hora":"05:00","pais":"MY","lugar":"Mersing","lat":2.45,"lon":103.833,"fonte":"aeroporto","boletim":"WMAU 302100Z 26005KT 230V290 8000 -TSGR FEW003 SCT025 25/24 Q1010"}
 ]
