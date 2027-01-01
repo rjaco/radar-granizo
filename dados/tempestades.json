@@ -93,5 +93,6 @@
 {"id":"tempestade-SBMG-2026-12-31","data":"2026-12-31","hora":"13:00","pais":"BR","uf":"PR","lugar":"Maringa","lat":-23.417,"lon":-51.95,"fonte":"aeroporto","ibge":4115200,"rajada":80},
 {"id":"tempestade-SBPJ-2026-12-31","data":"2026-12-31","hora":"14:30","pais":"BR","uf":"TO","lugar":"Palmas","lat":-10.291,"lon":-48.357,"fonte":"aeroporto","ibge":1721000,"rajada":65},
 {"id":"tempestade-SLVR-2026-12-31","data":"2026-12-31","hora":"02:21","pais":"BO","lugar":"Santa Cruz","lat":-17.645,"lon":-63.135,"fonte":"aeroporto","rajada":74},
-{"id":"tempestade-YPTN-2026-12-31","data":"2026-12-31","hora":"17:35","pais":"AU","lugar":"Katherine","lat":-14.523,"lon":132.383,"fonte":"aeroporto","rajada":80}
+{"id":"tempestade-YPTN-2026-12-31","data":"2026-12-31","hora":"17:35","pais":"AU","lugar":"Katherine","lat":-14.523,"lon":132.383,"fonte":"aeroporto","rajada":80},
+{"id":"tempestade-RJOR-2027-01-01","data":"2027-01-01","hora":"09:00","pais":"JP","lugar":"Tottori","lat":35.53,"lon":134.165,"fonte":"aeroporto","rajada":83}
 ]
