@@ -1,3 +1,4 @@
 [
-{"id":"aeroporto-EGLC-2027-01-01","data":"2027-01-01","hora":"08:50","pais":"GB","lugar":"London City","lat":51.505,"lon":0.055,"fonte":"aeroporto","boletim":"EGLC 010850Z AUTO 09014KT 7000 SHGR SCT006/// BKN012/// OVC026/// //////CB 05/04 Q0980"}
+{"id":"aeroporto-EGLC-2027-01-01","data":"2027-01-01","hora":"08:50","pais":"GB","lugar":"London City","lat":51.505,"lon":0.055,"fonte":"aeroporto","boletim":"EGLC 010850Z AUTO 09014KT 7000 SHGR SCT006/// BKN012/// OVC026/// //////CB 05/04 Q0980"},
+{"id":"aeroporto-TQS-2027-01-01","data":"2027-01-01","hora":"02:58","pais":"US","uf":"CA","lugar":"Vandenberg Space Force South","lat":34.636,"lon":-120.616,"fonte":"aeroporto","rajada":59,"boletim":"KTQS 011058Z AUTO 15019G28KT 7SM GR BKN014 OVC027 15/M20 A2951 RMK AO2 LTG DSNT SE-S RAE58GRB58 SLP995 $"}
 ]
