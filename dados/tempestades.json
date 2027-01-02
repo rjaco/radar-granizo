@@ -95,6 +95,7 @@
 {"id":"tempestade-SLVR-2026-12-31","data":"2026-12-31","hora":"02:21","pais":"BO","lugar":"Santa Cruz","lat":-17.645,"lon":-63.135,"fonte":"aeroporto","rajada":74},
 {"id":"tempestade-YPTN-2026-12-31","data":"2026-12-31","hora":"17:35","pais":"AU","lugar":"Katherine","lat":-14.523,"lon":132.383,"fonte":"aeroporto","rajada":80},
 {"id":"tempestade-FALA-2027-01-01","data":"2027-01-01","hora":"14:41","pais":"ZA","lugar":"Johannesburg","lat":-25.939,"lon":27.926,"fonte":"aeroporto","rajada":74},
+{"id":"tempestade-LGF-2027-01-01","data":"2027-01-01","hora":"20:29","pais":"US","uf":"AZ","lugar":"Laguna AAF","lat":32.86,"lon":-114.397,"fonte":"aeroporto","rajada":81},
 {"id":"tempestade-RJOR-2027-01-01","data":"2027-01-01","hora":"09:00","pais":"JP","lugar":"Tottori","lat":35.53,"lon":134.165,"fonte":"aeroporto","rajada":83},
 {"id":"tempestade-SBCG-2027-01-01","data":"2027-01-01","hora":"17:37","pais":"BR","uf":"MS","lugar":"Campo Grande","lat":-20.469,"lon":-54.672,"fonte":"aeroporto","ibge":5002704,"rajada":67},
 {"id":"tempestade-SBJV-2027-01-01","data":"2027-01-01","hora":"14:05","pais":"BR","uf":"SC","lugar":"Joinville","lat":-26.224,"lon":-48.797,"fonte":"aeroporto","ibge":4209102},
