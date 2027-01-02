@@ -1,75 +1,75 @@
 {
  "fontes": {
   "inmet": {
-   "ultimo_ok": "2027-01-01T15:48-03:00",
+   "ultimo_ok": "2027-01-01T21:16-03:00",
    "ok": true,
    "detalhe": 5,
    "erro": null
   },
   "aeroportos": {
-   "ultimo_ok": "2027-01-01T15:48-03:00",
+   "ultimo_ok": "2027-01-01T21:16-03:00",
    "ok": true,
    "detalhe": 2,
    "erro": null
   },
   "nws": {
-   "ultimo_ok": "2027-01-01T15:48-03:00",
+   "ultimo_ok": "2027-01-01T21:16-03:00",
    "ok": true,
    "detalhe": 18,
    "erro": null
   },
   "cocorahs": {
-   "ultimo_ok": "2027-01-01T15:48-03:00",
+   "ultimo_ok": "2027-01-01T21:16-03:00",
    "ok": true,
    "detalhe": 0,
    "erro": null
   },
   "dwd": {
-   "ultimo_ok": "2027-01-01T15:48-03:00",
+   "ultimo_ok": "2027-01-01T21:16-03:00",
    "ok": true,
-   "detalhe": 2,
+   "detalhe": 223,
    "erro": null
   },
   "avisos_eua": {
-   "ultimo_ok": "2027-01-01T15:48-03:00",
+   "ultimo_ok": "2027-01-01T21:16-03:00",
    "ok": true,
-   "detalhe": 6,
+   "detalhe": 1,
    "erro": null
   },
   "meteoalarm": {
-   "ultimo_ok": "2027-01-01T15:48-03:00",
+   "ultimo_ok": "2027-01-01T21:16-03:00",
    "ok": true,
-   "detalhe": 10,
+   "detalhe": 17,
    "erro": null
   },
   "smn_ar": {
-   "ultimo_ok": "2027-01-01T15:48-03:00",
+   "ultimo_ok": "2027-01-01T21:16-03:00",
    "ok": true,
-   "detalhe": 21,
+   "detalhe": 45,
    "erro": null
   },
   "dmh_py": {
-   "ultimo_ok": "2027-01-01T15:48-03:00",
+   "ultimo_ok": "2027-01-01T21:16-03:00",
    "ok": true,
    "detalhe": 0,
    "erro": null
   },
   "omm": {
-   "ultimo_ok": "2027-01-01T15:48-03:00",
+   "ultimo_ok": "2027-01-01T21:16-03:00",
    "ok": true,
-   "detalhe": 11,
+   "detalhe": 6,
    "erro": null
   },
   "jornais_br": {
-   "ultimo_ok": "2027-01-01T15:48-03:00",
+   "ultimo_ok": "2027-01-01T21:16-03:00",
    "ok": true,
-   "detalhe": 28,
+   "detalhe": 30,
    "erro": null
   },
   "gdelt": {
-   "ultimo_ok": "2027-01-01T15:48-03:00",
+   "ultimo_ok": "2027-01-01T21:16-03:00",
    "ok": true,
-   "detalhe": 8,
+   "detalhe": 5,
    "erro": null
   }
  },
@@ -81,10 +81,10 @@
   "56954"
  ],
  "inicio_arquivo_avisos": "2026-12-16",
- "salvo_em": "2027-01-01T15:48-03:00",
+ "salvo_em": "2027-01-01T21:16-03:00",
  "ate": {
-  "aeroportos": "2027-01-01T18:48+00:00",
-  "gdelt": "2027-01-01T19:00+00:00"
+  "aeroportos": "2027-01-02T00:16+00:00",
+  "gdelt": "2027-01-02T00:30+00:00"
  },
- "coletado_em": "2027-01-01T15:48-03:00"
+ "coletado_em": "2027-01-01T21:16-03:00"
 }
